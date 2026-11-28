@@ -121,10 +121,16 @@ const isActive = (key: RouteKey) => {
   }
 
   .site-header[data-scrolled] {
-    background: color-mix(in srgb, var(--bg) 78%, transparent);
+    background-color: color-mix(in srgb, var(--bg) 78%, transparent);
     backdrop-filter: blur(14px) saturate(140%);
-    -webkit-backdrop-filter: blur(14px) saturate(140%);
     border-bottom-color: var(--border);
+  }
+
+  /* While the mobile menu is open the header is solid and unfiltered: a backdrop-filter would make the header the
+     containing block of the fixed menu (Safari) and squeeze the menu into the header on a scrolled page. */
+  .site-header:has(> [data-mobile-menu][data-open]) {
+    background-color: var(--bg);
+    backdrop-filter: none;
   }
 
   .site-header[data-hidden]:not(:focus-within) {
@@ -295,7 +301,7 @@ const isActive = (key: RouteKey) => {
     z-index: var(--z-menu);
     overflow-y: auto;
     background-color: var(--bg);
-    padding-block: var(--space-l) var(--space-2xl);
+    padding-block: var(--space-m) var(--space-xl);
   }
 
   .mobile-list {
@@ -312,9 +318,9 @@ const isActive = (key: RouteKey) => {
     display: flex;
     align-items: baseline;
     gap: var(--space-s);
-    padding: 0.85rem 0;
+    padding: 0.6rem 0;
     font-family: var(--font-display);
-    font-size: var(--step-3);
+    font-size: var(--step-2);
     font-weight: 700;
     letter-spacing: -0.02em;
     text-decoration: none;
