@@ -231,16 +231,16 @@ const sl = {
         text: 'Trije ocenjevalci iz društva so del uradne žirije na finalu FIRST LEGO League UK National Final v Harrogateu.',
       },
       bodo: {
-        title: 'Evropski prvaki v Bodøju',
-        text: 'Slovenska ekipa Black&White postane evropski prvak, dva naša ocenjevalca pa skrbita za strokovno sojenje.',
+        title: 'Na evropskem prvenstvu v Bodøju',
+        text: 'Dva naša ocenjevalca sta del mednarodne žirije na prvenstvu FIRST LEGO League Open European Championship v Bodøju.',
       },
       harrogate25: {
         title: 'Znova v Harrogateu',
         text: 'Ocenjevalec in ocenjevalka iz društva sodita na finalu FIRST LEGO League UK Finals 2025.',
       },
       greece: {
-        title: 'Pokal in prostovoljci v Grčiji',
-        text: 'Trije prostovoljci DRITZ sodijo v Korintu, slovenska ekipa Eco Robots (OŠ Šentvid) pa osvoji pokal.',
+        title: 'Prostovoljci v Grčiji',
+        text: 'Trije prostovoljci DRITZ so ocenjevalci in sodniki na prvenstvu FIRST LEGO League Open International Championship Greece v Korintu.',
       },
     },
   },
@@ -377,12 +377,12 @@ const sl = {
         {
           code: 'SI',
           name: 'Slovenija',
-          text: 'Doma pomagamo pri organizaciji tekmovanj, pripravljamo delavnice in mentoriramo ekipe. Slovenske ekipe so posegle tudi po mednarodnih lovorikah – Black&White je leta 2024 postala evropski prvak, Eco Robots (OŠ Šentvid) pa je leta 2026 osvojila pokal v Grčiji.',
+          text: 'Doma pomagamo pri organizaciji tekmovanj, pripravljamo delavnice in mentoriramo ekipe. Naši člani na tekmovanjih prevzemajo organizacijske in sodniške vloge, mladim pa pomagamo na poti od prve delavnice do mednarodnih odrov.',
         },
         {
           code: 'HR',
           name: 'Hrvaška',
-          text: 'Vsako leto aktivno sodelujemo in pomagamo pri organizaciji državnega tekmovanja FIRST LEGO League. Naši člani prevzemajo organizacijske in sodniške vloge.',
+          text: 'Aktivno sodelujemo in pomagamo pri organizaciji državnega tekmovanja FIRST LEGO League. Naši člani prevzemajo organizacijske in sodniške vloge.',
         },
         {
           code: 'RS',

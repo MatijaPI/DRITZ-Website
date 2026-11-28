@@ -128,6 +128,15 @@ const schemaImage = await getImage({ src: image, width: 1200, format: 'jpg', qua
 </BaseLayout>
 
 <style>
+  /* Articles use a wider reading column than the default narrow container. */
+  .article .container--narrow {
+    width: min(100% - 2 * var(--gutter), 60rem);
+  }
+
+  .article-body {
+    max-width: none;
+  }
+
   .article-head {
     display: grid;
     gap: var(--space-m);

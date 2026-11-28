@@ -508,6 +508,71 @@ a {
   line-height: 1.6;
 }
 
+/* Photos in a post: an image line, optionally followed by an *italic* caption line in the same
+   paragraph. Two or more images in one paragraph form a gallery. */
+.prose p:has(> img) {
+  display: grid;
+  gap: var(--space-xs);
+  margin-block: var(--space-l);
+}
+
+/* A single photo stays a little narrower than the text column. */
+.prose p:has(> img):not(:has(> img + img)) {
+  max-width: 48rem;
+  margin-inline: auto;
+}
+
+@media (min-width: 40em) {
+  .prose p:has(> img + img) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.prose p:has(> img) img {
+  width: 100%;
+  border-radius: var(--radius-m);
+  background: var(--surface-strong);
+}
+
+.prose p:has(> img + img) img {
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.prose p:has(> img) em {
+  grid-column: 1 / -1;
+  font-size: var(--step--1);
+  font-style: normal;
+  color: var(--text-subtle);
+}
+
+.prose table {
+  display: block;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.prose th,
+.prose td {
+  padding: 0.65em 0.9em 0.65em 0;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose th {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--text-subtle);
+  border-bottom-color: var(--border-strong);
+}
+
 /* =========================================================================
    Motion primitives (progressive enhancement)
    Content is fully visible without JS: hiding only happens once

@@ -1,17 +1,19 @@
 ---
 translationKey: adria-region
-title: 'Društvo DRITZ kot steber regijskega gibanja FLL: soustvarjamo državna prvenstva v soseščini'
+title: 'Društvo DRITZ na tekmovanjih FLL na Hrvaškem, v Srbiji in v Črni gori'
 seoTitle: Društvo DRITZ in FIRST LEGO League v regiji Adrija
 description: 'Društvo DRITZ vsako leto pomaga pri organizaciji tekmovanj FIRST LEGO League na Hrvaškem, v Srbiji in v Črni gori, kjer člani prevzemajo tudi sodniške vloge.'
-excerpt: 'Vsako leto aktivno sodelujemo in pomagamo pri organizaciji državnih tekmovanj FIRST LEGO League na Hrvaškem, v Srbiji in v Črni gori, kjer naši člani prevzemajo ključne organizacijske ter sodniške vloge.'
+excerpt: 'Vsako leto pomagamo pri organizaciji državnih tekmovanj FIRST LEGO League na Hrvaškem, v Srbiji in v Črni gori, kjer naši člani prevzemajo organizacijske in sodniške vloge.'
 dateLabel: 'Regija Adrija (Hrvaška, Srbija, Črna gora)'
 location: Hrvaška, Srbija, Črna gora
 image: ../../../assets/images/fll-regija-adrija.jpg
 imageAlt: Sodelovanje Društva DRITZ na tekmovanjih FIRST LEGO League v regiji Adrija
 ---
 
-Povezovanje in širjenje znanja ne poznata meja, kar v Društvu DRITZ dokazujemo s svojim stalnim delovanjem v širši regiji. Vsako leto aktivno sodelujemo in pomagamo pri organizaciji državnih tekmovanj FIRST LEGO League na Hrvaškem, v Srbiji in v Črni gori.
+Mednarodno delo Društva DRITZ se ne začne na velikih prvenstvih v tujini, ampak v naši soseščini. Vsako leto pomagamo pri organizaciji državnih tekmovanj FIRST LEGO League na Hrvaškem, v Srbiji in v Črni gori.
 
-Naši člani s svojimi bogatimi izkušnjami in strokovnim znanjem na teh turnirjih prevzemajo ključne organizacijske ter sodniške vloge. S tem pomembno prispevamo k dvigu ravni mladinske robotike na celotnem Balkanu ter utrjujemo partnerske vezi z regijskimi organizatorji FLL.
+## Organizatorji in sodniki
 
-Ponosni smo, da lahko soustvarjamo nepozabne tehnološke izkušnje za mlade ume tudi zunaj naših meja!
+Naši člani na teh turnirjih prevzemajo organizacijske in sodniške vloge. Svoje izkušnje z mednarodnih prvenstev prenašajo na regijska tekmovanja, s tem pa pomagajo dvigovati raven mladinske robotike v regiji in krepijo vezi z organizatorji FLL v sosednjih državah.
+
+Ponosni smo, da lahko mladim tudi zunaj naših meja pomagamo pri tekmovalnih izkušnjah, ki jih ne bodo pozabili.

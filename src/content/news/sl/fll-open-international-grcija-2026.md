@@ -1,17 +1,31 @@
 ---
 translationKey: greece-2026
-title: Ekipa in prostovoljci Društva DRITZ z izjemnim uspehom na prvenstvu FLL v Grčiji
-seoTitle: Prvenstvo FIRST LEGO League v Grčiji 2026
-description: 'Trije prostovoljci Društva DRITZ so bili sodniki na FIRST LEGO League Open International Greece 2026 v Korintu, ekipa Eco Robots pa je osvojila pokal.'
-excerpt: 'Med 8. in 11. majem 2026 je pri Korintu potekalo prvenstvo FLL Open International Championship Greece 2026. Trije prostovoljci Društva DRITZ so delovali kot ocenjevalci in sodniki, slovenska ekipa Eco Robots pa je osvojila pokal.'
+title: 'Trije prostovoljci Društva DRITZ na prvenstvu FLL v Grčiji, EkoRobotki tretji za zasnovo robota'
+seoTitle: 'Prostovoljci DRITZ na FLL Open International Greece 2026'
+description: 'Trije člani Društva DRITZ so bili ocenjevalci in sodniki na FIRST LEGO League Open International Championship Greece 2026, EkoRobotki pa tretji za zasnovo robota.'
+excerpt: 'Med 8. in 11. majem 2026 so bili trije prostovoljci Društva DRITZ ocenjevalci in sodniki na prvenstvu FIRST LEGO League Open International Championship Greece pri Korintu. Slovenska ekipa EkoRobotki je osvojila 3. mesto za zasnovo robota.'
 date: 2026-05-12
 location: Korint, Grčija
 image: ../../../assets/images/fll-grcija-2026.png
-imageAlt: Dogajanje na prvenstvu FIRST LEGO League Open International Championship Greece 2026 v Korintu
+imageAlt: Prostovoljci na odru pod napisom Volunteers na prvenstvu FIRST LEGO League Open International Championship Greece 2026, med njimi Žan Močivnik, častni član Društva DRITZ
 ---
 
-Med 8. in 11. majem 2026 je pri grškem mestu Korint potekalo mednarodno prvenstvo FLL Open International Championship Greece 2026, kjer je Slovenija zablestela na vseh področjih.
+Med 8. in 11. majem 2026 je prizorišče The Ranch v Sofiku pri Korintu gostilo FIRST LEGO League Open International Championship Greece 2026. V ekipi ocenjevalcev in sodnikov so bili tudi trije prostovoljci, člani Društva DRITZ.
 
-Trije prostovoljci, člani Društva DRITZ, so kot del ekipe ocenjevalcev in sodnikov opravili vrhunsko delo, slovenska ekipa Eco Robots (OŠ Šentvid) pa je v močni svetovni konkurenci osvojila pokal.
+## Ocenjevalci in sodniki
 
-Iskrene čestitke našim prostovoljcem za izjemen trud in ekipi za fantastičen zgodovinski uspeh!
+Za vsakim mednarodnim prvenstvom stoji velika ekipa prostovoljcev. Ocenjevalci se z ekipami pogovarjajo o robotih, projektih in temeljnih vrednotah, sodniki pa skrbijo za pošteno izvedbo robotske igre. Naši trije člani so bili del te ekipe in so s svojim delom pomagali, da je prvenstvo potekalo tako, kot si ga ekipe zaslužijo.
+
+Po Maroku, Veliki Britaniji in Norveški je bila Grčija nova država, v kateri so člani društva prispevali k izvedbi mednarodnega prvenstva FLL.
+
+## Žan Močivnik med najizkušenejšimi prostovoljci
+
+Posebej smo ponosni na **Žana Močivnika**, častnega člana Društva DRITZ. Na otvoritvi prvenstva je stal na odru kot eden izmed treh najizkušenejših prostovoljcev na dogodku – v programu FIRST LEGO League ima namreč že **več kot 14 let izkušenj**. Žan je tudi na fotografiji na vrhu prispevka.
+
+Več kot štirinajst let v programu pomeni veliko tekmovanj in veliko ur, namenjenih mladim. Hvala, Žan, za vse, kar si dal skupnosti FLL, in za zgled, ki ga daješ vsem nam.
+
+## Ponosni na EkoRobotke
+
+Na istem prvenstvu je slovenska ekipa **EkoRobotki (Eco Robots) z OŠ Šentvid iz Ljubljane** osvojila **3. mesto za zasnovo robota (Robot Design Award)**. Nagrada je v celoti zasluga ekipe in njenih mentorjev, za nas pa je bil to še en lep trenutek, ko je slovenska ekipa stopila na oder v dvorani, v kateri so delali tudi naši člani.
+
+Hvala našim trem prostovoljcem za ves vloženi čas in znanje, EkoRobotkom pa iskrene čestitke. Ponosni smo na oboje – na mlade, ki se kosajo z najboljšimi na svetu, in na člane, ki s prostovoljnim delom gradijo mednarodno skupnost FIRST LEGO League.
