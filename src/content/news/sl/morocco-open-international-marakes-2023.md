@@ -1,17 +1,23 @@
 ---
 translationKey: marrakech-2023
-title: 'Marakeš v znamenju robotike: naša trojica prvič na afriškem odru FLL – in to z izjemnim priznanjem!'
+title: 'Trije naši ocenjevalci v Marakešu in pokal za najboljšega prostovoljca'
 seoTitle: Morocco Open International 2023 v Marakešu
-description: 'Trije člani Društva DRITZ so sodili na FIRST LEGO League Morocco Open International 2023 v Marakešu, Valentin Šeško pa je prejel pokal za najboljšega prostovoljca.'
-excerpt: 'Maroko je maja 2023 gostil mednarodno prvenstvo FLL Morocco Open International. V uradni sodniški žiriji so bili trije prostovoljci Društva DRITZ, ocenjevalec Valentin Šeško pa je prejel pokal za najboljšega prostovoljca tekmovanja.'
+description: 'Trije prostovoljci DRITZ so ocenjevali na FIRST LEGO League Morocco Open International 2023 v Marakešu, Valentin Šeško pa je prejel pokal za najboljšega prostovoljca.'
+excerpt: 'Med 18. in 21. majem 2023 je Marakeš gostil prvenstvo FIRST LEGO League Morocco Open International. V uradni žiriji so bili trije naši prostovoljci, Valentin Šeško pa je prejel pokal za najboljšega prostovoljca tekmovanja.'
 date: 2023-05-21
 location: Marakeš, Maroko
 image: ../../../assets/images/fll-marakes-2023.jpg
 imageAlt: Priznanje za najboljšega prostovoljca na tekmovanju FIRST LEGO League Morocco Open International 2023
 ---
 
-Med 18. in 21. majem 2023 je Maroko gostil mednarodno prvenstvo FIRST LEGO League Morocco Open International 2023 – in Društvo DRITZ ni manjkalo. V vročem Marakešu so se tekmovanja sezone SUPERPOWERED udeležili trije naši prostovoljci, ki so zasedli mesta v uradni sodniški žiriji.
+Med 18. in 21. majem 2023 je Marakeš gostil mednarodno prvenstvo FIRST LEGO League Morocco Open International 2023 v sezoni SUPERPOWERED. V uradni žiriji so bili tudi trije naši prostovoljci.
 
-Turnir pa se je končal s prav posebnim slavjem: naš ocenjevalec Valentin Šeško je na zaključni slovesnosti prejel prestižni pokal za najboljšega prostovoljca tekmovanja! Priznanje je odraz njegove izjemne energije, strokovnosti in predanosti skupnosti FLL.
+## Prvič na afriškem odru FLL
 
-Velika hvala in iskrene čestitke celotni trojici, še posebej pa našemu nagrajencu za ta izjemen mednarodni uspeh!
+Za našo trojico je bil Marakeš prvo prvenstvo FLL v Afriki. Kot ocenjevalci so se z ekipami pogovarjali o njihovih projektih in robotih ter skupaj z drugimi člani žirije odločali o nagradah.
+
+## Pokal za Valentina Šeška
+
+Prvenstvo se je končalo s posebnim priznanjem. Na zaključni slovesnosti je naš ocenjevalec **Valentin Šeško** prejel pokal za **najboljšega prostovoljca tekmovanja** – priznanje za njegovo energijo, strokovnost in predanost skupnosti FLL.
+
+Hvala vsem trem za ves vloženi čas in znanje, Valentinu pa iskrene čestitke. Ponosni smo na našo trojico, ki je v Marakešu pokazala, kaj pomeni prostovoljno delo v mednarodni skupnosti FLL.

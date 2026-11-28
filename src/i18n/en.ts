@@ -157,7 +157,7 @@ const en: Dict = {
     },
     contact: {
       eyebrow: '08 // Contact',
-      title: 'Hello, human!',
+      title: 'Hello, partner!',
       body: 'A question, an idea for a workshop or a proposal to work together? Drop us a line – we are happy to help.',
       link: 'Open the contact form',
     },
@@ -231,16 +231,16 @@ const en: Dict = {
         text: 'Three judges from the society sit on the official panel at the FIRST LEGO League UK National Final in Harrogate.',
       },
       bodo: {
-        title: 'European champions in Bodø',
-        text: 'Slovenian team Black&White become European champions, with two of our judges on the panel.',
+        title: 'At the European championship in Bodø',
+        text: 'Two of our judges sit on the international jury at the FIRST LEGO League Open European Championship in Bodø.',
       },
       harrogate25: {
         title: 'Back in Harrogate',
         text: 'Two judges from the society serve on the panel at the FIRST LEGO League UK Finals 2025.',
       },
       greece: {
-        title: 'A trophy and volunteers in Greece',
-        text: 'Three DRITZ volunteers judge in Corinth, and Slovenian team Eco Robots (OŠ Šentvid) win a trophy.',
+        title: 'Volunteers in Greece',
+        text: 'Three DRITZ volunteers serve as judges and referees at the FIRST LEGO League Open International Championship Greece in Corinth.',
       },
     },
   },
@@ -377,12 +377,12 @@ const en: Dict = {
         {
           code: 'SI',
           name: 'Slovenia',
-          text: 'At home we help organise competitions, run workshops and mentor teams. Slovenian teams have also won international honours: Black&White became European champions in 2024, and Eco Robots (OŠ Šentvid) won a trophy in Greece in 2026.',
+          text: 'At home we help organise competitions, run workshops and mentor teams. Our members take on organisational and judging roles at competitions, and we support young people on their way from their first workshop to international stages.',
         },
         {
           code: 'HR',
           name: 'Croatia',
-          text: 'Every year we take part in and help organise the national FIRST LEGO League competition. Our members take on organising and judging roles.',
+          text: 'We take part in and help organise the national FIRST LEGO League competition. Our members take on organising and judging roles.',
         },
         {
           code: 'RS',
@@ -523,7 +523,7 @@ const en: Dict = {
     },
     hero: {
       eyebrow: 'Contact',
-      title: 'Hello, human!',
+      title: 'Hello, partner!',
       lead: 'Got a question, an idea or a proposal to work together? Write to us – we will reply as soon as we can.',
     },
     details: {

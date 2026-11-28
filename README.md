@@ -45,10 +45,13 @@ Settings → Pages → Source to "GitHub Actions".** Details: [`docs/deployment.
 | Motto (+ alternatives)                                                                   | `src/i18n/motto.ts` → change `ACTIVE_MOTTO`                                   |
 | Contact details, legal name, social profiles                                             | `src/data/site.ts`                                                            |
 | Supporters per season + logos                                                            | `src/data/supporters.ts` (logo files in `src/assets/images/`)                 |
-| Timeline milestones                                                                      | `src/data/timeline.ts` (+ texts under `timeline.items` in the i18n files)     |
+| Timeline milestones (society milestones only, not team results)                          | `src/data/timeline.ts` (+ texts under `timeline.items` in the i18n files)     |
 | News posts                                                                               | `src/content/news/sl/*.md` and `src/content/news/en/*.md`                     |
 | Privacy policy                                                                           | `src/content/legal/sl/zasebnost.md`, `src/content/legal/en/privacy.md`        |
 | Photos                                                                                   | `src/assets/images/` (any size — the build makes AVIF/WebP in several widths) |
+
+> The repository is public: remove EXIF/GPS metadata from photos before committing them, and only publish photos
+> the society is allowed to use.
 
 ### Translations
 
@@ -89,6 +92,26 @@ Settings → Pages → Source to "GitHub Actions".** Details: [`docs/deployment.
 3. `npm run dev` to check, then commit and push. The news list, homepage, sitemap, hreflang and OG image update
    automatically. If the date is unknown, omit `date` and set `dateLabel: "…"` instead. `draft: true` hides a post.
 
+#### Photos, galleries and tables inside a post
+
+```md
+![Alt text describing the photo](../../../assets/images/fll-zagreb-2027-team.jpg)
+_Optional caption on the line directly below the image._
+
+![First photo](../../../assets/images/a.jpg)
+![Second photo](../../../assets/images/b.jpg)
+_Two or more images in one paragraph form a gallery (two columns on wider screens)._
+```
+
+Regular Markdown tables are styled automatically and scroll sideways on small screens.
+
+#### Writing guidelines
+
+- Write from the point of view of the post's `date`: do not mention events that happened later.
+- Keep team achievements and the work of DRITZ members clearly apart — team results belong to the teams.
+- Use "ocenjevalec" / judge for judging-room roles and "sodnik" / referee for the Robot Game.
+- The Slovenian and English versions must say the same thing (same sections, photos, links and facts).
+
 ### Adding a new page (both languages)
 
 1. Add a route key to `src/i18n/routes.ts`, e.g. `camps: { sl: '/tabori/', en: '/en/camps/' }`.
@@ -125,5 +148,5 @@ environment variables (off by default) — update the privacy policy first.
 
 ## Licences
 
-Code © Društvo DRITZ. Fonts: Bricolage Grotesque, Inter, JetBrains Mono — SIL Open Font License 1.1
+Code © Društvo DRITZ. Photos remain the property of their authors. Fonts: Bricolage Grotesque, Inter, JetBrains Mono — SIL Open Font License 1.1
 (`src/assets/fonts/OFL-LICENSE.txt`). Partner logos belong to their owners.
