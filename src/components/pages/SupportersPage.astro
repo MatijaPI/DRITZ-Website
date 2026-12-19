@@ -31,6 +31,15 @@ const howIcons: IconName[] = ['heart', 'robot', 'users'];
 >
   <PageHero eyebrow={s.hero.eyebrow} title={s.hero.title} lead={s.hero.lead} />
 
+  <div class="container ambassadors" data-reveal>
+    <p class="ambassadors-badge">
+      <span class="ambassadors-seal">
+        <Icon name="award" size={30} />
+      </span>
+      <span class="ambassadors-text">{s.ambassadors}</span>
+    </p>
+  </div>
+
   <SupportersMarquee locale={locale} />
 
   <section class="section section--tight" aria-labelledby="seasons-title">
@@ -114,6 +123,122 @@ const howIcons: IconName[] = ['heart', 'robot', 'users'];
 </BaseLayout>
 
 <style>
+  /* "Ambasadorji znanja" — the sponsorship programme, crowning the logo strip. */
+  .ambassadors {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-m);
+    margin-bottom: var(--space-s);
+  }
+
+  .ambassadors::before,
+  .ambassadors::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent) 60%, transparent));
+  }
+
+  .ambassadors::after {
+    transform: scaleX(-1);
+  }
+
+  .ambassadors-badge {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    overflow: hidden;
+    padding: 0.6rem 1.75rem 0.6rem 0.6rem;
+    border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+    border-radius: var(--radius-pill);
+    background: linear-gradient(
+      120deg,
+      color-mix(in srgb, var(--accent) 18%, transparent),
+      color-mix(in srgb, var(--accent) 4%, transparent) 75%
+    );
+    box-shadow:
+      0 0 48px -12px var(--glow-accent),
+      inset 0 1px 0 rgb(255 255 255 / 0.08);
+  }
+
+  .ambassadors-seal {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    background: var(--accent);
+    color: var(--accent-contrast);
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 18%, transparent);
+  }
+
+  .ambassadors-text {
+    font-family: var(--font-display);
+    font-size: var(--step-3);
+    font-weight: 800;
+    letter-spacing: var(--tracking-tight);
+    line-height: 1.05;
+    background: linear-gradient(100deg, var(--text) 10%, var(--accent-text) 70%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Slow sheen across the badge. */
+  .ambassadors-badge::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(110deg, transparent 40%, rgb(255 255 255 / 0.18) 50%, transparent 60%);
+    transform: translateX(-120%);
+    pointer-events: none;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .ambassadors-badge::after {
+      animation: ambassadors-sheen 7s var(--ease-out) infinite;
+    }
+  }
+
+  :global([data-motion='paused']) .ambassadors-badge::after {
+    animation: none;
+  }
+
+  @keyframes ambassadors-sheen {
+    0%,
+    75% {
+      transform: translateX(-120%);
+    }
+
+    100% {
+      transform: translateX(120%);
+    }
+  }
+
+  @media (max-width: 40em) {
+    .ambassadors::before,
+    .ambassadors::after {
+      display: none;
+    }
+
+    .ambassadors-badge {
+      gap: 0.75rem;
+      padding: 0.5rem 1.25rem 0.5rem 0.5rem;
+    }
+
+    .ambassadors-seal {
+      width: 2.75rem;
+      height: 2.75rem;
+    }
+
+    .ambassadors-text {
+      font-size: var(--step-2);
+    }
+  }
+
   .block-title {
     margin-bottom: var(--space-l);
   }
@@ -209,7 +334,41 @@ const howIcons: IconName[] = ['heart', 'robot', 'users'];
     font-weight: 800;
     letter-spacing: var(--tracking-tight);
     line-height: 1;
-    color: var(--accent-text);
+    /* Same treatment as the "Ambasadorji znanja" badge: white-to-amber text, glow and a slow sheen. */
+    width: fit-content;
+    margin-inline: auto;
+    background:
+      linear-gradient(110deg, transparent 40%, rgb(255 255 255 / 0.45) 50%, transparent 60%) 100% 0 / 250% 100% no-repeat,
+      linear-gradient(100deg, var(--text) 10%, var(--accent-text) 70%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 0 28px var(--glow-accent));
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .thanks {
+      animation: thanks-sheen 7s var(--ease-out) infinite;
+    }
+  }
+
+  :global([data-motion='paused']) .thanks {
+    animation: none;
+  }
+
+  @keyframes thanks-sheen {
+    0%,
+    75% {
+      background-position:
+        100% 0,
+        0 0;
+    }
+
+    100% {
+      background-position:
+        0% 0,
+        0 0;
+    }
   }
 
   .how {

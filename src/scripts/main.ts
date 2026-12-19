@@ -4,6 +4,7 @@
  */
 import { initHeader, initMobileMenu, initTheme } from './ui.ts';
 import { initLanguage } from './language.ts';
+import { initConsent } from './consent.ts';
 import { initReveals, initCounters, initStagger, initCycle } from './motion.ts';
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -12,6 +13,7 @@ const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matc
 initTheme();
 initHeader();
 initMobileMenu();
+initConsent();
 initLanguage();
 initStagger();
 initReveals(reducedMotion);

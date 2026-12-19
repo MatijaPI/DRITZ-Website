@@ -60,6 +60,15 @@ const sl = {
     dismiss: 'Zapri obvestilo',
   },
 
+  consent: {
+    title: 'Piškotki za analitiko',
+    text: 'Če se strinjate, uporabimo Google Analytics, da vidimo, katere vsebine obiskovalci berejo, in stran izboljšamo. Brez vaše privolitve ne nastavimo nobenega analitičnega piškotka in Googlu ne pošljemo ničesar. Izbiro lahko kadar koli spremenite v nogi strani.',
+    policy: 'Politika zasebnosti',
+    accept: 'Sprejmi',
+    reject: 'Zavrni',
+    settings: 'Nastavitve piškotkov',
+  },
+
   footer: {
     tagline:
       'Neprofitno društvo za raziskovanje in izobraževanje o tehnologiji in znanosti. Robotika, delavnice in FIRST LEGO League v Sloveniji, na Hrvaškem, v Srbiji in v Črni gori.',
@@ -68,7 +77,7 @@ const sl = {
     reach: 'Stik',
     legal: 'Pravno',
     copyright: '© {year} Društvo DRITZ. Vse pravice pridržane.',
-    built: 'Narejeno s spoštovanjem do vaše zasebnosti: brez piškotkov in sledilnikov.',
+    built: 'Narejeno s spoštovanjem do vaše zasebnosti: analitika le z vašo privolitvijo.',
     social: 'Družbena omrežja',
   },
 
@@ -451,12 +460,13 @@ const sl = {
     seasonsTitle: 'Donatorji in partnerji po sezonah',
     season: 'Sezona {season}',
     logoAlt: 'Logotip podjetja {name}',
+    ambassadors: 'Ambasadorji znanja',
     how: {
       title: 'Kako lahko pomagate',
       items: [
         {
           title: 'Donacija ali sponzorstvo',
-          text: 'Finančna podpora omogoča delavnice, opremo ter udeležbo mladih in prostovoljcev na tekmovanjih.',
+          text: 'Finančna podpora omogoča delavnice, opremo ter udeležbo mladih in prostovoljcev na tekmovanjih. Podjetja sponzorji postanejo naši Ambasadorji znanja.',
         },
         {
           title: 'Oprema in material',

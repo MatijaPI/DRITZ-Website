@@ -142,9 +142,11 @@ Regular Markdown tables are styled automatically and scroll sideways on small sc
 
 ## Privacy
 
-No cookies, no trackers, no third-party requests (fonts are self-hosted). `localStorage` stores only the chosen
-language/theme and whether the language banner was dismissed. Optional cookieless analytics can be enabled via
-environment variables (off by default) — update the privacy policy first.
+Google Analytics 4 runs through Google Tag Manager (container `GTM-PFP3LDP8`, `src/data/site.ts`) and only after the
+visitor accepts the consent banner: Consent Mode v2 defaults to denied and `gtm.js` is not requested before consent.
+Visitors can change their choice via "Cookie settings" in the footer. Fonts are self-hosted. `localStorage` stores the
+chosen language/theme, whether the language banner was dismissed and the cookie choice. Keep the privacy policy
+(`src/content/legal/`) in step with any change to tracking.
 
 ## Licences
 

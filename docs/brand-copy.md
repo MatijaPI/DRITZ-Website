@@ -77,7 +77,7 @@ Source: `manifesto`, `values`, `about.mission`, `about.vision` in `src/i18n/sl.t
 | Activities intro | vedno z rokami pri delu in glavo v oblakih                 | always hands-on, with our heads in the clouds              |
 | Join hero        | V tej ekipi je prostor še za enega                         | There is always room for one more on this team             |
 | Form error       | Vpišite veljaven e-poštni naslov, na primer ime@primer.si. | Please enter a valid email address, e.g. name@example.com. |
-| Footer           | brez piškotkov in sledilnikov                              | no cookies, no trackers                                    |
+| Footer           | analitika le z vašo privolitvijo                           | analytics only with your consent                           |
 
 ## 6. Kinetic presentation
 

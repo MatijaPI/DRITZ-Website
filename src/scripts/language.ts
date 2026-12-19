@@ -41,9 +41,14 @@ export function initLanguage(): void {
   const suggest = (pageLang === 'sl' && target === 'en' && !browserIsSl) || (pageLang === 'en' && target === 'sl' && browserIsSl);
   if (!suggest) return;
 
-  window.setTimeout(() => {
-    banner.hidden = false;
-  }, 1200);
+  const reveal = () =>
+    window.setTimeout(() => {
+      banner.hidden = false;
+    }, 1200);
+  // Both banners sit at the bottom of the screen: wait until the cookie choice is made.
+  const consent = document.querySelector<HTMLElement>('[data-consent]');
+  if (consent && !consent.hidden) document.addEventListener('dritz:consent', reveal, { once: true });
+  else reveal();
   banner.querySelector('[data-lang-dismiss]')?.addEventListener('click', () => {
     banner.hidden = true;
     store(BANNER_KEY, '1');

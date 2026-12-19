@@ -1,7 +1,7 @@
 ---
 import Logo from '../ui/Logo.astro';
 import Icon from '../ui/Icon.astro';
-import { site } from '../../data/site.ts';
+import { site, env } from '../../data/site.ts';
 import { t, fmt, path, type Locale, type RouteKey } from '../../i18n/index.ts';
 import { activeMotto } from '../../i18n/motto.ts';
 
@@ -104,6 +104,11 @@ const columns: { title: string; links: { key: RouteKey; label: string }[] }[] = 
     <div class="footer-bottom">
       <p>{fmt(d.footer.copyright, { year })}</p>
       <p class="muted">{d.footer.built}</p>
+      {env.gtmId && (
+        <button type="button" class="consent-open mono" data-consent-open hidden>
+          {d.consent.settings}
+        </button>
+      )}
       <a href="#main" class="to-top mono" data-cursor="hover">
         {d.a11y.backToTop}
         <Icon name="arrow-up" size={16} />
@@ -230,6 +235,21 @@ const columns: { title: string; links: { key: RouteKey; label: string }[] }[] = 
     padding-top: var(--space-m);
     border-top: 1px solid var(--border);
     font-size: 0.875rem;
+  }
+
+  .consent-open {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--text-muted);
+    font: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    cursor: pointer;
+  }
+
+  .consent-open:hover {
+    color: var(--accent-text);
   }
 
   .to-top {
