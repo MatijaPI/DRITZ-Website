@@ -1,0 +1,97 @@
+---
+/**
+ * Consent for analytics cookies (Google Analytics via Tag Manager). Rendered hidden;
+ * src/scripts/consent.ts reveals it while no choice is stored and when the visitor
+ * reopens it from the footer. Accept and reject are equally prominent, and the page
+ * stays usable without answering.
+ */
+import { t, path, type Locale } from '../../i18n/index.ts';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const d = t(locale);
+---
+
+<aside class="consent" data-consent hidden aria-labelledby="consent-title">
+  <p id="consent-title" class="consent-title">
+    {d.consent.title}
+  </p>
+  <p class="consent-text">
+    {d.consent.text} <a href={path('privacy', locale)}>{d.consent.policy}</a>
+  </p>
+  <div class="consent-actions">
+    <button type="button" class="btn btn--ghost btn--small" data-consent-choice="denied">
+      {d.consent.reject}
+    </button>
+    <button type="button" class="btn btn--ghost btn--small" data-consent-choice="granted">
+      {d.consent.accept}
+    </button>
+  </div>
+</aside>
+
+<style>
+  .consent {
+    position: fixed;
+    left: 50%;
+    bottom: max(1rem, env(safe-area-inset-bottom));
+    z-index: var(--z-banner);
+    width: min(100% - 2rem, 40rem);
+    transform: translateX(-50%);
+    display: grid;
+    gap: 0.6rem;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-l);
+    background: var(--surface-strong);
+    box-shadow: var(--shadow-l);
+    padding: 1rem 1.25rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .consent:not([hidden]) {
+      animation: consent-in 600ms var(--ease-out) both;
+    }
+  }
+
+  @keyframes consent-in {
+    from {
+      opacity: 0;
+      transform: translate(-50%, 20px);
+    }
+  }
+
+  .consent-title {
+    font-weight: 700;
+  }
+
+  .consent-text {
+    font-size: 0.9375rem;
+    color: var(--text-muted);
+  }
+
+  .consent-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: flex-end;
+  }
+
+  .consent-actions .btn {
+    flex: 1 1 8rem;
+  }
+
+  .btn--small {
+    min-height: 2.5rem;
+    padding: 0.5em 1.1em;
+    font-size: 0.875rem;
+  }
+
+  @media (min-width: 30em) {
+    .consent-actions .btn {
+      flex: 0 0 auto;
+      min-width: 8rem;
+    }
+  }
+</style>

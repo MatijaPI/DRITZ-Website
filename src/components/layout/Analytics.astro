@@ -1,14 +1,50 @@
 ---
 /**
- * Optional, privacy-friendly analytics. Disabled unless PUBLIC_ANALYTICS_PROVIDER
- * is set at build time (see .env.example). Both supported providers are cookieless.
- * If you enable it, update the privacy policy first (src/content/legal/).
+ * Analytics, rendered at the top of <head>.
+ *
+ * Google Tag Manager (GA4): Consent Mode v2 defaults to "denied" and gtm.js is only
+ * requested once the visitor has accepted analytics cookies (ConsentBanner.astro,
+ * src/scripts/consent.ts). Without consent nothing is sent to Google.
+ *
+ * Plausible / Umami: optional cookieless alternatives, disabled unless
+ * PUBLIC_ANALYTICS_PROVIDER is set at build time (see .env.example).
+ * Whatever you enable, keep the privacy policy in step (src/content/legal/).
  */
 import { env } from '../../data/site.ts';
 
+const { gtmId } = env;
 const { provider, domain, src, id } = env.analytics;
 ---
 
+{gtmId && <script is:inline define:vars={{ gtmId }}>
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () {
+    // gtag needs the Arguments object itself, not an array (rest params break Consent Mode).
+    // eslint-disable-next-line prefer-rest-params
+    window.dataLayer.push(arguments);
+  };
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+  });
+  gtag('js', new Date());
+  window.dritzLoadGtm = function () {
+    if (document.getElementById('gtm-js')) return;
+    gtag('consent', 'update', { analytics_storage: 'granted' });
+    const s = document.createElement('script');
+    s.id = 'gtm-js';
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(gtmId);
+    document.head.append(s);
+  };
+  try {
+    if (localStorage.getItem('dritz-consent') === 'granted') window.dritzLoadGtm();
+  } catch {
+    /* storage blocked: no stored consent, nothing loads */
+  }
+</script>}
 {provider === 'plausible' && domain && (
   <script is:inline defer data-domain={domain} src={src || 'https://plausible.io/js/script.js'} />
 )}

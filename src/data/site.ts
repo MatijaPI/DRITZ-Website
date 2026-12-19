@@ -32,6 +32,12 @@ export const site = {
 export const env = {
   googleSiteVerification: import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION ?? '',
   formEndpoint: import.meta.env.PUBLIC_FORM_ENDPOINT ?? '',
+  /**
+   * Google Tag Manager container (Google Analytics 4). Loaded only after the visitor
+   * accepts analytics cookies in the consent banner. Production builds only, unless
+   * PUBLIC_GTM_ID is set (e.g. to test the banner locally).
+   */
+  gtmId: import.meta.env.PUBLIC_GTM_ID ?? (import.meta.env.PROD ? 'GTM-PFP3LDP8' : ''),
   analytics: {
     provider: (import.meta.env.PUBLIC_ANALYTICS_PROVIDER ?? '') as '' | 'plausible' | 'umami',
     domain: import.meta.env.PUBLIC_ANALYTICS_DOMAIN ?? '',

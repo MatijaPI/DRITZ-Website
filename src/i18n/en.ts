@@ -61,6 +61,15 @@ const en: Dict = {
     dismiss: 'Dismiss',
   },
 
+  consent: {
+    title: 'Analytics cookies',
+    text: 'With your consent, we use Google Analytics to see which content visitors read so we can improve the site. Without your consent we set no analytics cookies and send nothing to Google. You can change your choice at any time in the footer.',
+    policy: 'Privacy policy',
+    accept: 'Accept',
+    reject: 'Reject',
+    settings: 'Cookie settings',
+  },
+
   footer: {
     tagline:
       'A non-profit society for research and education in technology and science. Robotics, workshops and FIRST LEGO League in Slovenia, Croatia, Serbia and Montenegro.',
@@ -69,7 +78,7 @@ const en: Dict = {
     reach: 'Reach us',
     legal: 'Legal',
     copyright: '© {year} Društvo DRITZ. All rights reserved.',
-    built: 'Built with respect for your privacy: no cookies, no trackers.',
+    built: 'Built with respect for your privacy: analytics only with your consent.',
     social: 'Social media',
   },
 

@@ -5,6 +5,7 @@ import inter from '../assets/fonts/inter-var.woff2?url';
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
 import LangBanner from '../components/layout/LangBanner.astro';
+import ConsentBanner from '../components/layout/ConsentBanner.astro';
 import Breadcrumbs from '../components/layout/Breadcrumbs.astro';
 import Analytics from '../components/layout/Analytics.astro';
 import { site, env } from '../data/site.ts';
@@ -78,6 +79,7 @@ const ldJson = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
 <html lang={meta.htmlLang} data-theme="dark" data-locale={locale}>
   <head>
     <meta charset="utf-8" />
+    <Analytics />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
@@ -148,7 +150,6 @@ const ldJson = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     <meta name="twitter:image:alt" content={ogImageAlt ?? d.meta.defaultOgAlt} />
 
     {graph.length > 0 && <script type="application/ld+json" set:html={ldJson} />}
-    <Analytics />
   </head>
   <body class={bodyClass}>
     <a class="skip-link" href="#main">
@@ -156,6 +157,7 @@ const ldJson = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     </a>
     <Header locale={locale} alternates={alternates} />
     <LangBanner locale={locale} alternates={alternates} />
+    {env.gtmId && <ConsentBanner locale={locale} />}
     <main id="main" tabindex="-1">
       {breadcrumbs && breadcrumbs.length > 1 && <Breadcrumbs locale={locale} crumbs={breadcrumbs} />}
       <slot />
