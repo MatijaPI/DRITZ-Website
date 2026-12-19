@@ -460,12 +460,13 @@ const en: Dict = {
     seasonsTitle: 'Donors and partners by season',
     season: 'Season {season}',
     logoAlt: '{name} company logo',
+    ambassadors: 'Knowledge Ambassadors',
     how: {
       title: 'How you can help',
       items: [
         {
           title: 'Donations and sponsorship',
-          text: 'Financial support pays for workshops, equipment and competition travel for young people and volunteers.',
+          text: 'Financial support pays for workshops, equipment and competition travel for young people and volunteers. Sponsoring companies become our Knowledge Ambassadors.',
         },
         {
           title: 'Equipment and materials',

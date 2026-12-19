@@ -460,12 +460,13 @@ const sl = {
     seasonsTitle: 'Donatorji in partnerji po sezonah',
     season: 'Sezona {season}',
     logoAlt: 'Logotip podjetja {name}',
+    ambassadors: 'Ambasadorji znanja',
     how: {
       title: 'Kako lahko pomagate',
       items: [
         {
           title: 'Donacija ali sponzorstvo',
-          text: 'Finančna podpora omogoča delavnice, opremo ter udeležbo mladih in prostovoljcev na tekmovanjih.',
+          text: 'Finančna podpora omogoča delavnice, opremo ter udeležbo mladih in prostovoljcev na tekmovanjih. Podjetja sponzorji postanejo naši Ambasadorji znanja.',
         },
         {
           title: 'Oprema in material',
